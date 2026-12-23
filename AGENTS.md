@@ -17,3 +17,6 @@ to require authentication. Never put credentials in the repo.
 These results describe the latest analyzed main revision. Only CI publishes
 functional changes on main. Never create per-branch projects or publish a local
 checkout to this project.
+
+Public release PRs and merge groups must pass the hosted runner allowlist,
+Gitleaks and TruffleHog secret scan, and Semgrep. Keep release packages out of Git.
