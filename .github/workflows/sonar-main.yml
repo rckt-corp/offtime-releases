@@ -13,3 +13,5 @@ jobs:
       include_readme: true
     secrets:
       project_token: ${{ secrets.SONAR_MAIN_TOKEN }}
+
+# Verify the organization-required SonarQube pull request workflow.
